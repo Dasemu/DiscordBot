@@ -1,0 +1,5 @@
+discord.py[voice]>=2.4
+# davey 0.2.0 never marks the DAVE session ready under discord.py 2.7.1, so audio goes out unencrypted and clients drop it
+davey>=0.1,<0.2
+yt-dlp[default]
+python-dotenv>=1.0
